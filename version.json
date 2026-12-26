@@ -4,7 +4,14 @@
   "releaseDate": "2026-12-26",
   "minimumSupportedVersion": "1.0.0",
   "releaseChannel": "stable",
-  "releaseNotes": "GIODANO Vocal Studio Pro V1.2.8: Full 6-language localization (English, Khmer with Kantumruy Pro, Simplified Chinese, Thai, Vietnamese, Korean), Settings system, and Software Update framework.",
-  "installerUrl": "",
-  "installerSha256": ""
+  "releaseNotes": "GIODANO Vocal Studio Pro V1.2.8: Full 6-language localization (English, Khmer with Kantumruy Pro, Simplified Chinese, Thai, Vietnamese, Korean), Settings system, Software Update framework, and Online License Check.",
+  "changelog": [
+    "Added full 6-language localization (English, Khmer, Simplified Chinese, Thai, Vietnamese, Korean)",
+    "Bundled offline Kantumruy Pro and Noto Sans Unicode fonts for Khmer, Thai, CJK, and Vietnamese",
+    "Added Settings system (General, Shortcuts, System Setup, About)",
+    "Added Software Update system with HTTPS manifest & SHA-256 verification",
+    "Added Google Sheets Online License Check alongside offline Ed25519 verification"
+  ],
+  "installerUrl": "https://github.com/leabchang-lang/GIODANO-Vocal-Studio-Pro/releases/download/v1.2.8/GIODANO_Vocal_Studio_Pro_V1.2.8_Installer.exe",
+  "installerSha256": "e1037dc3f4e58587ecf8ca9f0cdf0b4bcd2eac42ef1f68bb0cdf9bfd2604aa2d"
 }
