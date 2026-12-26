@@ -1,17 +1,17 @@
 {
   "productId": "GIODANO_VOCAL_STUDIO_PRO",
-  "latestVersion": "1.2.9",
+  "latestVersion": "1.3.0",
   "releaseDate": "2026-12-26",
   "minimumSupportedVersion": "1.0.0",
   "releaseChannel": "stable",
-  "releaseNotes": "GIODANO Vocal Studio Pro V1.2.9: Google Sheets Online License activation, Offline lock & tamper protection, JS obfuscation & Electron Fuses hardening, and Software Update manifest integration.",
-  "installerUrl": "https://github.com/leabchang-lang/GIODANO-Vocal-Studio-Pro/releases/download/v1.2.9/GIODANO_Vocal_Studio_Pro_V1.2.9_Installer.exe",
-  "installerSha256": "eb45630292099b1cf95c3cb8b94608b41820f472c0fc284598651b9312494139",
+  "releaseNotes": "GIODANO Vocal Studio Pro V1.3.0: Professional 7-page Windows Setup Wizard, silent background update check with Settings red badge, automatic background update installation, and security hardening.",
+  "installerUrl": "https://github.com/leabchang-lang/GIODANO-Vocal-Studio-Pro/releases/download/v1.3.0/GIODANO_Vocal_Studio_Pro_V1.3.0_Installer.exe",
+  "installerSha256": "aa78f40e7b0196d2b1328869347e743895ecc3911e09b53dbfe87f0120b5a40a",
   "changelog": [
-    "Added full 6-language localization (English, Khmer, Simplified Chinese, Thai, Vietnamese, Korean)",
-    "Bundled offline Kantumruy Pro and Noto Sans Unicode fonts for Khmer, Thai, CJK, and Vietnamese",
-    "Added Settings system (General, Shortcuts, System Setup, About)",
-    "Added Software Update system with HTTPS manifest & SHA-256 verification",
-    "Added Google Sheets Online License Check alongside offline Ed25519 verification"
+    "Redesigned Windows NSIS installer into a 7-page assisted Setup Wizard with Desktop & Start Menu shortcut options",
+    "Added silent background update check on startup with red notification badge on the Settings icon (opens Settings > About directly)",
+    "Added automatic silent background update installation when download reaches 100%",
+    "Added Google Sheets Online License Check, offline lock & anti-tamper hardware ban protection",
+    "Hardened Electron main/preload scripts with JS obfuscation and Electron Security Fuses"
   ]
 }
