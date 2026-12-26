@@ -1,0 +1,10 @@
+{
+  "productId": "GIODANO_VOCAL_STUDIO_PRO",
+  "latestVersion": "1.2.8",
+  "releaseDate": "2026-12-26",
+  "minimumSupportedVersion": "1.0.0",
+  "releaseChannel": "stable",
+  "releaseNotes": "GIODANO Vocal Studio Pro V1.2.8: Full 6-language localization (English, Khmer with Kantumruy Pro, Simplified Chinese, Thai, Vietnamese, Korean), Settings system, and Software Update framework.",
+  "installerUrl": "",
+  "installerSha256": ""
+}
