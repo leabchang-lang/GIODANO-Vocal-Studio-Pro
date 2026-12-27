@@ -1,17 +1,17 @@
 {
   "productId": "GIODANO_VOCAL_STUDIO_PRO",
-  "latestVersion": "1.3.2",
+  "latestVersion": "1.3.3",
   "releaseDate": "2026-12-27",
   "minimumSupportedVersion": "1.0.0",
   "releaseChannel": "stable",
-  "releaseNotes": "GIODANO Vocal Studio Pro V1.3.2: Fixed Finish page app launch and silent background auto-update installation without cmd window.",
-  "installerUrl": "https://github.com/leabchang-lang/GIODANO-Vocal-Studio-Pro/releases/download/v1.3.2/GIODANO_Vocal_Studio_Pro_V1.3.2_Installer.exe",
-  "installerSha256": "81c6479dec8049cf251ba3023011d161b8cd87c31f12f81b562468d3d5f595f8",
+  "releaseNotes": "GIODANO Vocal Studio Pro V1.3.3: Added Vocal Restoration, Vocal Naturalness Enhancement, Vocal Delay, 4 new genre presets, themed Unsaved Changes dialog, compact Edit menu, and mono routing & layout fixes.",
+  "installerUrl": "https://github.com/leabchang-lang/GIODANO-Vocal-Studio-Pro/releases/download/v1.3.3/GIODANO_Vocal_Studio_Pro_V1.3.3_Installer.exe",
+  "installerSha256": "16f213b7553eca61b525ee317664b07ea63e7c933ac49001975a8573c17f617e",
   "changelog": [
-    "Redesigned Windows NSIS installer into a 7-page assisted Setup Wizard with Desktop & Start Menu shortcut options",
-    "Added silent background update check on startup with red notification badge on the Settings icon (opens Settings > About directly)",
-    "Added automatic silent background update installation when download reaches 100%",
-    "Added Google Sheets Online License Check, offline lock & anti-tamper hardware ban protection",
-    "Hardened Electron main/preload scripts with JS obfuscation and Electron Security Fuses"
+    "Added Vocal Restoration tab with phase-aware True Mono Conversion, STFT De-Reverb, Adaptive De-Delay, progress, cancellation, and A/B comparison",
+    "Added Vocal Naturalness tab for metallic artifact reduction, robotic resonance suppression, stem cleanup, and breath/dynamics preservation",
+    "Added Vocal Delay tab with Mono, Stereo, Ping-Pong, BPM sync, and 6 factory delay modes, plus 4 new genre vocal presets (19 total)",
+    "Fixed mono playback right-channel routing in AudioWorklets and Master In/Out Gain stacked layout with 0.1 dB numeric inputs",
+    "Unified top toolbar Edit dropdown menu, removed duplicate top Export button, and added dark-themed Unsaved Changes confirmation dialog"
   ]
 }
