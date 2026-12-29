@@ -1,17 +1,18 @@
 {
   "productId": "GIODANO_VOCAL_STUDIO_PRO",
-  "latestVersion": "1.3.3",
-  "releaseDate": "2026-12-27",
+  "latestVersion": "1.3.4",
+  "releaseDate": "2026-12-29",
   "minimumSupportedVersion": "1.0.0",
   "releaseChannel": "stable",
-  "releaseNotes": "GIODANO Vocal Studio Pro V1.3.3: Added Vocal Restoration, Vocal Naturalness Enhancement, Vocal Delay, 4 new genre presets, themed Unsaved Changes dialog, compact Edit menu, and mono routing & layout fixes.",
-  "installerUrl": "https://github.com/leabchang-lang/GIODANO-Vocal-Studio-Pro/releases/download/v1.3.3/GIODANO_Vocal_Studio_Pro_V1.3.3_Installer.exe",
-  "installerSha256": "16f213b7553eca61b525ee317664b07ea63e7c933ac49001975a8573c17f617e",
+  "releaseNotes": "GIODANO Vocal Studio Pro V1.3.4: Simplified 5-module workstation (De-Reverb & De-Delay, Gate, Parametric EQ, Compressor, De-Esser), native PyTorch CUDA Mel-Band RoFormer inference with persistent GPU daemon, FP16/FP32 profiles, automatic startup model readiness, Offline AI Runtime Pack support, fixed Export Audio filename resolution, Phase 2.3 neural dereverberation & stereo Mid/Side accuracy fixes, updated License PRO FEATURES, and bilingual (EN/KM) About & Guide.",
+  "installerUrl": "https://github.com/leabchang-lang/GIODANO-Vocal-Studio-Pro/releases/download/v1.3.4/GIODANO_Vocal_Studio_Pro_V1.3.4_Installer.exe",
+  "installerSha256": "a4f32ef6f7402c275c4afc413546c9a163a0469f4cad0370ec5114b9675f71a7",
   "changelog": [
-    "Added Vocal Restoration tab with phase-aware True Mono Conversion, STFT De-Reverb, Adaptive De-Delay, progress, cancellation, and A/B comparison",
-    "Added Vocal Naturalness tab for metallic artifact reduction, robotic resonance suppression, stem cleanup, and breath/dynamics preservation",
-    "Added Vocal Delay tab with Mono, Stereo, Ping-Pong, BPM sync, and 6 factory delay modes, plus 4 new genre vocal presets (19 total)",
-    "Fixed mono playback right-channel routing in AudioWorklets and Master In/Out Gain stacked layout with 0.1 dB numeric inputs",
-    "Unified top toolbar Edit dropdown menu, removed duplicate top Export button, and added dark-themed Unsaved Changes confirmation dialog"
+    "Streamlined workspace and signal chain to five core modules: De-Reverb & De-Delay, Gate, Parametric EQ, Compressor, and De-Esser, with 6 focused Hybrid AI factory presets",
+    "Added native Mel-Band RoFormer PyTorch CUDA & CPU inference with persistent daemon caching, FP16 Fast GPU / FP32 High Quality / Low Memory profiles, and automatic startup model initialization",
+    "Fixed Mel-Band RoFormer stereo STFT (f s) channel ordering and removed reverberant Side re-injection for accurate dry vocal preservation without unequal Mid/Side attenuation",
+    "Fixed Export Audio output filename and destination folder resolution with Unicode (Khmer/Thai) support and overwrite confirmation",
+    "Added Offline AI Runtime Pack packaging & one-click installation with hardware, FFmpeg, and VC++ Redistributable validation",
+    "Updated License Management PRO FEATURES list and added bilingual (Khmer & English) About & Guide tabs in Settings"
   ]
 }
